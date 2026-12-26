@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>L L Vidros e Espelhos | Vidraçaria em Santos</title>
+<meta name="description" content="Envidraçamento de sacadas, espelhos e box em Santos. Peça seu orçamento no WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anybody:wght@600;800&family=Hanken+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--ink:#0d0e10;--ink2:#17191c;--silver:#c9ced3;--led:#f2c46b;--paper:#eceeef;--m:clamp(20px,5vw,64px)}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+body{font:400 17px/1.55 'Hanken Grotesk',sans-serif;color:var(--ink);background:var(--paper);padding-bottom:0}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:'Anybody',sans-serif;font-weight:800;line-height:1;letter-spacing:-.01em;text-transform:uppercase}
+.w{padding:clamp(56px,9vw,110px) var(--m)}
+.dark{background:var(--ink);color:#e9ebed}
+.lab{font:700 12px/1 'Hanken Grotesk';letter-spacing:.18em;text-transform:uppercase;margin-bottom:18px;color:#5b6168}
+.dark .lab{color:var(--led)}
+.btn{display:inline-block;background:var(--led);color:var(--ink);font-weight:700;padding:16px 26px;text-decoration:none;border-radius:2px;font-size:16px}
+.btn.o{background:none;color:#fff;border:1px solid #ffffff66}
+/* topo */
+.top{display:grid;grid-template-columns:minmax(0,1fr);min-height:0}
+.top .pic{position:relative;aspect-ratio:4/3.4;overflow:hidden}
+.top .pic img{width:100%;height:100%;object-fit:cover}
+.top .tx{padding:36px var(--m) 56px}
+.brand{font:800 14px 'Anybody';letter-spacing:.2em;text-transform:uppercase;color:var(--silver);margin-bottom:26px;display:flex;gap:10px;align-items:center}
+.brand i{width:26px;height:26px;border:2px solid var(--silver);display:inline-block;border-radius:2px;position:relative}
+.brand i:after{content:"";position:absolute;left:5px;top:5px;width:9px;height:12px;border:2px solid var(--silver)}
+h1{font-size:clamp(40px,11vw,92px);margin-bottom:22px}
+h1 em{font-style:normal;color:var(--led)}
+.top p{max-width:46ch;color:#c4c8cc;margin-bottom:28px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+@media(min-width:900px){.top{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);min-height:min(820px,100vh)}.top .pic{order:2;aspect-ratio:auto}.top .tx{padding-top:56px;align-self:center}}
+/* faixa */
+.faixa{background:var(--led);color:var(--ink);padding:22px var(--m);display:flex;gap:18px 40px;flex-wrap:wrap;align-items:center;font-weight:500}
+.faixa b{font:800 44px/1 'Anybody'}
+.faixa span{font-size:15px}
+/* servicos */
+.sv{display:grid;gap:0;margin-top:40px}
+.s{display:grid;grid-template-columns:minmax(0,1fr);border-top:1px solid #0d0e1033}
+.s .pic{aspect-ratio:4/3;overflow:hidden}.s .pic img{width:100%;height:100%;object-fit:cover}
+.s .t{padding:26px 0 44px}
+.s h3{font-size:clamp(28px,6vw,44px);margin-bottom:12px}
+.s .n{font:800 13px 'Anybody';letter-spacing:.14em;color:#6a7077;margin-bottom:14px}
+.s p{max-width:44ch;color:#33373c}
+@media(min-width:900px){.s{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:56px;align-items:center;padding:28px 0}.s:nth-child(even) .pic{order:2}.s .t{padding:0}}
+/* galeria */
+.g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:36px}
+.g .pic{overflow:hidden;aspect-ratio:3/4}.g .pic img{width:100%;height:100%;object-fit:cover}
+.g .pic.l{grid-column:1/-1;aspect-ratio:16/10}
+@media(min-width:900px){.g{grid-template-columns:repeat(3,minmax(0,1fr))}.g .pic.l{grid-column:span 2;aspect-ratio:auto}}
+/* passos */
+.p3{display:grid;gap:30px;margin-top:40px}
+.p3 div{border-top:2px solid var(--led);padding-top:18px}
+.p3 b{font:800 54px/1 'Anybody';color:var(--led);display:block;margin-bottom:10px}
+.p3 h3{font-size:24px;margin-bottom:8px;color:#fff}.p3 p{color:#b9bec3}
+@media(min-width:900px){.p3{grid-template-columns:repeat(3,minmax(0,1fr))}}
+/* avaliacoes */
+.rv{display:grid;gap:18px;margin-top:36px}
+.rv blockquote{background:#fff;padding:28px;border-left:5px solid var(--ink)}
+.rv q{display:block;font-size:19px;line-height:1.45;quotes:none;margin-bottom:18px}
+.rv cite{font-style:normal;font-size:14px;color:#50565c}.rv .st{color:#b5810b;letter-spacing:3px;display:block;margin-bottom:10px}
+@media(min-width:900px){.rv{grid-template-columns:repeat(3,minmax(0,1fr))}}
+/* loja */
+.lj{display:grid;gap:30px;align-items:center}
+.lj .pic{overflow:hidden}.lj .pic img{width:100%}
+.lj p{color:#c4c8cc;max-width:44ch}.lj h2{margin-bottom:18px}
+@media(min-width:900px){.lj{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:56px}}
+/* pedido */
+h2{font-size:clamp(32px,7vw,64px);max-width:16ch}
+form{margin-top:32px;max-width:640px}
+fieldset{border:0;padding:0;display:grid;gap:10px;margin-bottom:22px}
+legend{font-weight:700;margin-bottom:12px}
+fieldset label{display:block;padding:14px 16px;background:#fff;border:1px solid #0d0e1033;cursor:pointer;border-radius:2px}
+fieldset label:has(input[type=checkbox]:checked){background:var(--led);color:var(--ink);border-color:var(--led);font-weight:700}
+fieldset label:has(:focus-visible){outline:3px solid var(--led);outline-offset:2px}
+fieldset input{margin-right:10px;accent-color:var(--led)}
+form>label{display:block;font-weight:700;margin-bottom:8px}
+form input[type=text]{width:100%;padding:14px;border:1px solid #0d0e1055;font:inherit;background:#fff;border-radius:2px}
+[data-msg]{background:#fff;padding:16px;margin:20px 0;border-left:5px solid var(--led);font-size:15px}
+/* duvidas */
+details{border-top:1px solid #ffffff2e;padding:20px 0}details:last-child{border-bottom:1px solid #ffffff2e}
+summary{cursor:pointer;font-weight:700;font-size:19px}details p{margin-top:12px;color:#b9bec3;max-width:60ch}
+/* horario */
+.hr{display:grid;gap:36px}.hr table{border-collapse:collapse;width:100%;max-width:440px}
+.hr td{padding:11px 0;border-bottom:1px solid #0d0e1026}.hr td:last-child{text-align:right;font-weight:700}
+.hr address{font-style:normal;margin-bottom:22px}
+@media(min-width:900px){.hr{grid-template-columns:1fr 1fr}}
+footer{background:var(--ink);color:#8b9096;padding:28px var(--m) 110px;font-size:14px}
+.fx{position:fixed;left:12px;right:12px;bottom:12px;z-index:9;transform:translateY(170%);transition:transform .3s;text-align:center;box-shadow:0 6px 24px #0006}
+.fx.on{transform:none}
+@media(min-width:900px){.fx{left:auto;right:24px;width:auto}}
+</style></head><body>
+
+<header class="top dark">
+ <div class="pic"><img src="img/sacada-h.jpg" alt="Sacada com fechamento em vidro, vista para os prédios de Santos" width="960" height="704" data-abre="0"></div>
+ <div class="tx">
+  <div class="brand" data-abre="0"><i></i>L L Vidros</div>
+  <h1 data-abre="1">Vidro e espelho <em>sob medida</em> em Santos</h1>
+  <p data-abre="2">Envidraçamento de sacadas, espelhos e box. Atendimento em Santos, loja no Macuco.</p>
+  <div class="cta" data-cta-topo data-abre="3"><a data-btn class="btn" href="https://wa.me/5513996601948?text=Oi%2C%20vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento.">Pedir orçamento no WhatsApp</a><a data-btn class="btn o" href="#servicos">Ver serviços</a></div>
+ </div>
+</header>
+
+<div class="faixa"><b>4,7</b><span><strong>nota no Google</strong><br>199 avaliações de clientes</span><span>R. Batista Pereira, 112, Macuco, Santos</span></div>
+
+<section class="w" id="servicos"><div class="lab">Serviços</div><h2>O que a L L faz</h2>
+ <div class="sv">
+  <article class="s"><div class="pic" data-entra="foto"><div class="pic"><img src="img/sacada.jpg" alt="Sacada envidraçada" width="900" height="1200" loading="lazy"></div></div><div class="t"><div class="n">01</div><h3>Envidraçamento de sacadas</h3><p>Fechamento da sacada em vidro, com perfis em preto. Você ganha vista aberta e a área fechada.</p></div></article>
+  <article class="s"><div class="pic" data-entra="foto"><div class="pic"><img src="img/losango.jpg" alt="Espelho com cortes em losango" width="900" height="1200" loading="lazy"></div></div><div class="t"><div class="n">02</div><h3>Espelhos decorativos</h3><p>Espelho com recortes em losango, que dá profundidade à parede da sala ou da cozinha.</p></div></article>
+  <article class="s"><div class="pic" data-entra="foto"><div class="pic"><img src="img/led.jpg" alt="Espelho de banheiro com moldura de luz" width="1050" height="513" loading="lazy"></div></div><div class="t"><div class="n">03</div><h3>Espelho com iluminação</h3><p>Espelho com moldura de luz para banheiro, sob medida para a bancada.</p></div></article>
+  <article class="s"><div class="pic" data-entra="foto"><div class="pic"><img src="img/box.jpg" alt="Box de vidro no banheiro" width="700" height="887" loading="lazy"></div></div><div class="t"><div class="n">04</div><h3>Box de banheiro</h3><p>Box em vidro com ferragem dourada, feito para o seu banheiro.</p></div></article>
+  <article class="s"><div class="pic" data-entra="foto"><div class="pic"><img src="img/painel.jpg" alt="Painel de espelho ao lado da janela" width="901" height="1200" loading="lazy"></div></div><div class="t"><div class="n">05</div><h3>Painéis de espelho</h3><p>Painel grande, de parede inteira, com luz embutida na moldura.</p></div></article>
+ </div></section>
+
+<section class="w dark"><div class="lab">Trabalhos feitos</div><h2>Trabalhos entregues</h2>
+ <div class="g">
+  <div class="pic l"><img src="img/painel-led.jpg" alt="Painel de espelho com luz" width="1200" height="720" loading="lazy"></div>
+  <div class="pic"><img src="img/sacada-h.jpg" alt="Sacada fechada em vidro" width="960" height="704" loading="lazy"></div>
+  <div class="pic"><img src="img/losango-d.jpg" alt="Espelho em losangos" width="1120" height="934" loading="lazy"></div>
+  <div class="pic l"><img src="img/banheiro.jpg" alt="Banheiro com box e espelho" width="1200" height="800" loading="lazy"></div>
+  <div class="pic"><img src="img/box.jpg" alt="Box em vidro" width="700" height="887" loading="lazy"></div>
+  <div class="pic"><img src="img/sacada.jpg" alt="Sacada curva com vidro" width="900" height="1200" loading="lazy"></div>
+ </div></section>
+
+<section class="w"><div class="lab">Como funciona</div><h2>Pedir é simples</h2>
+ <div class="p3" style="color:var(--ink)">
+  <div><b style="color:#b5810b">1</b><h3 style="color:var(--ink)">Mande no WhatsApp</h3><p style="color:#40454b">Conte o que precisa e mande uma foto do lugar.</p></div>
+  <div><b style="color:#b5810b">2</b><h3 style="color:var(--ink)">Receba o orçamento</h3><p style="color:#40454b">A equipe responde com o orçamento do serviço.</p></div>
+  <div><b style="color:#b5810b">3</b><h3 style="color:var(--ink)">Serviço instalado</h3><p style="color:#40454b">Combinado o orçamento, a L L faz o serviço.</p></div>
+ </div></section>
+
+<section class="w dark"><div class="lab">Avaliações</div><h2>Quem deu 5 estrelas</h2>
+ <div class="rv" style="color:var(--ink)">
+  <blockquote data-entra="sobe"><span class="st">★★★★★</span><q>Atendimento rápido, sério e muito confiável. Ficou exatamente como eu esperava. Recomendo sem pensar duas vezes!</q><cite>Jeferson R., no Google</cite></blockquote>
+  <blockquote><span class="st">★★★★★</span><q>Ótimo profissional! Trabalho de qualidade, instalação muito bem feita e atendimento excelente.</q><cite>Edi C., no Google</cite></blockquote>
+  <blockquote><span class="st">★★★★★</span><q>Melhor custo benefício Serviço limpo super bem prestado por profissionais super qualificados e atenciosos Eu indico de olhos fechados</q><cite>Fernada B., no Google</cite></blockquote>
+ </div></section>
+
+<section class="w"><div class="lj" style="color:var(--ink)"><div class="pic" data-entra="foto"><div class="pic"><img src="img/fachada.jpg" alt="Fachada da L L Vidros no Macuco" width="1290" height="962" loading="lazy"></div></div><div><div class="lab">A loja</div><h2 style="color:var(--ink)">No Macuco, em Santos</h2><p style="color:#33373c;margin-top:18px">Passe na R. Batista Pereira, 112, ou chame no WhatsApp para falar do seu projeto.</p></div></div></section>
+
+<section class="w dark" id="pedido"><div class="lab">Orçamento</div><h2>Monte o pedido de orçamento</h2>
+ <form data-pedido="5513996601948" data-oi="Oi, L L Vidros! Vim pelo site e quero" data-verbo="pedir" data-vazio="um orçamento" data-fim="Pode me passar um orçamento?" style="color:var(--ink)">
+  <fieldset><legend style="color:#fff">O que você precisa?</legend>
+   <label><input type="checkbox" value="envidraçamento de sacada" checked>Envidraçamento de sacada</label>
+   <label><input type="checkbox" value="espelho decorativo">Espelho decorativo</label>
+   <label><input type="checkbox" value="espelho com iluminação">Espelho com iluminação</label>
+   <label><input type="checkbox" value="box de banheiro">Box de banheiro</label>
+   <label><input type="checkbox" value="painel de espelho">Painel de espelho</label>
+  </fieldset>
+  <label for="det" style="color:#fff">Bairro e o que precisa</label><input id="det" type="text" maxlength="160" placeholder="Ex.: Gonzaga, sacada de 4 m">
+  <p data-msg aria-live="polite">Oi, L L Vidros! Vim pelo site e quero um orçamento.</p>
+  <a data-btn data-envia class="btn" href="https://wa.me/5513996601948" target="_blank" rel="noopener">Enviar no WhatsApp</a>
+ </form></section>
+
+<section class="w dark" style="padding-top:0"><div class="lab">Dúvidas</div><h2 style="margin-bottom:30px">Perguntas comuns</h2>
+ <details><summary>Como peço um orçamento?</summary><p>Pelo WhatsApp (13) 99660-1948: conte o que precisa e mande uma foto do lugar.</p></details>
+ <details><summary>Onde fica a loja?</summary><p>R. Batista Pereira, 112, Macuco, Santos - SP.</p></details>
+ <details><summary>Qual o horário?</summary><p>Segunda a sexta, das 9h às 18h. Sábado, das 9h às 13h. Domingo fechado.</p></details>
+ <details><summary>Quanto custa?</summary><p>Depende da medida e do serviço. Pergunte no WhatsApp.</p></details>
+ <details><summary>Quais serviços vocês fazem?</summary><p>Envidraçamento de sacadas, espelhos, espelhos com iluminação, box e painéis de espelho.</p></details>
+</section>
+
+<section class="w"><div class="lab">Horário e endereço</div><h2>Venha ou chame</h2>
+ <div class="hr" style="margin-top:34px"><div><address><strong>L L Vidros e Espelhos</strong><br>R. Batista Pereira, 112<br>Macuco, Santos - SP, 11015-101<br>(13) 99660-1948</address><a data-btn class="btn" style="background:var(--ink);color:#fff" href="https://wa.me/5513996601948?text=Oi%2C%20vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento.">Chamar no WhatsApp</a></div>
+ <table><tr><td>Segunda a sexta</td><td>9h às 18h</td></tr><tr><td>Sábado</td><td>9h às 13h</td></tr><tr><td>Domingo</td><td>Fechado</td></tr></table></div></section>
+
+<footer>L L Vidros e Espelhos · Santos - SP</footer>
+<a data-btn class="btn fx" href="https://wa.me/5513996601948?text=Oi%2C%20vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento.">Pedir orçamento no WhatsApp</a>
+<script>addEventListener('scroll',()=>document.querySelector('.fx').classList.toggle('on',scrollY>700),{passive:true})</script>
+<script src="kit.js" defer></script>
+</body></html>
